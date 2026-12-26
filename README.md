@@ -1,30 +1,13 @@
-# SOUL Prakriti - Farmhouse Community Website
+# SOUL Prakriti
 
-This project is a premium, responsive landing page for the SOUL Prakriti farmhouse community in Haridwar.
+A static landing page for the SOUL Prakriti farmhouse community in Haridwar. It includes an amenities section, enquiry form, animations and a mobile menu.
 
-## Features
+## Run locally
 
-- **Responsive Design:** Optimized for desktop and mobile devices.
-- **Interactive Map:** Tabbed interface for exploring the 5 Zones of amenities.
-- **Smooth Animations:** Scroll-triggered animations and hover effects for a dynamic feel.
-- **Premium Aesthetics:** Nature-inspired color palette, glassmorphism effects, and custom typography.
-- **Contact Form:** Integrated enquiry form section.
+Open `index.html` directly, or serve the directory locally:
 
-## How to Run
+```sh
+python3 -m http.server 8000
+```
 
-1.  Open the `index.html` file in any modern web browser (Chrome, Firefox, Edge, Safari).
-2.  For the best experience (and to ensure all assets load correctly without CORS issues), it is recommended to use a local development server.
-    -   If using **VS Code**, install the "Live Server" extension and click "Go Live" at the bottom right.
-    -   Or runs a simple python server: `python -m http.server` and navigate to `http://localhost:8000`.
-
-## Technologies
-
--   **HTML5:** Semantic structure and SEO best practices.
--   **CSS3:** Custom properties, Flexbox/Grid layouts, and Animations.
--   **JavaScript:** DOM manipulation for tabs and mobile menu.
--   **Google Fonts:** Outfit and Playfair Display using CDN.
--   **Font Awesome:** For icons using CDN.
-
-## Credits
-
--   Images sourced from Unsplash for demonstration purposes.
+The HTML is in [`index.html`](index.html), styling in [`styles.css`](styles.css), and page interactions in [`script.js`](script.js). Images are in [`images/`](images/). Some fonts, icons and demonstration images are loaded from external sources.
